@@ -579,7 +579,7 @@ function takeLawyers(k){const ar=p=>p.areas||['car'];let list=net.lawyer.filter(
  return out.sort((x,y)=>dist(x.id)-dist(y.id))}
 
 /* ---- lead delivery ---- */
-const LEAD_ENDPOINT='https://formsubmit.co/ajax/shawn@thecrashconnection.com';
+const LEAD_ENDPOINT='https://formsubmit.co/ajax/09dd191e6c773ebf5f893308cd6e83d1';
 const leadId='TCC-'+Date.now().toString(36).toUpperCase();
 function sendLead(stage,extra){
  if(!/^https?:/.test(location.protocol)||/claude\.ai|claudeusercontent/.test(location.hostname))return; /* only from the live site */
