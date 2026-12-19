@@ -145,7 +145,7 @@ label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
 input{width:100%;font:17px Inter,sans-serif;padding:13px 15px;min-height:52px;border:1.5px solid var(--line);border-radius:12px;background:#fbfcfe;color:var(--ink)}
 input:focus{outline:none;border-color:var(--sea);background:#fff;box-shadow:0 0 0 4px rgba(26,111,214,.15)}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 12px}
-.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--mute);margin-top:16px;line-height:1.45}
+.mopt{margin:8px 0 0;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px}.consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--mute);margin-top:16px;line-height:1.45}
 .consent input{width:22px;height:22px;min-height:0;flex:none;accent-color:#1a6fd6}
 .wq .btn{width:100%;margin-top:18px}
 .late{margin-top:12px;background:#fff6e8;border:1px solid #f3c674;border-radius:12px;padding:10px 12px;font-size:14px}
@@ -261,7 +261,7 @@ h3{letter-spacing:-.01em}
 .eyebrow{letter-spacing:.18em;font-weight:700;font-size:12.5px}
 @media(max-width:600px){.kicker{font-size:11px;letter-spacing:.14em;gap:10px}.kicker::before{width:22px}.hero h1{font-size:38px}}
 .btn.sm{white-space:nowrap}@media(max-width:600px){nav .btn.sm{padding:0 14px;font-size:14px;min-height:40px}}
-.summary{align-items:flex-end}.sumtext{flex:1 1 420px}.summary .consent{margin-top:10px}.summary .err{margin-top:6px}
+.consent.mopt{font-size:15px;color:var(--ink);margin-top:10px}.summary{align-items:flex-end}.sumtext{flex:1 1 420px}.summary .consent{margin-top:10px}.summary .err{margin-top:6px}
 .lawhint{margin:-4px 0 16px;color:var(--mute);font-size:15px;max-width:52em}
 .pcard.top{border-color:var(--sea);box-shadow:0 18px 40px -26px rgba(26,111,214,.6)}
 .topbadge{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--sea);border-radius:999px;padding:4px 10px}
@@ -339,7 +339,7 @@ h3{letter-spacing:-.01em}
       </div>
       <button class="btn bigcta" type="button" data-open="0">Get started. It's free <span class="arr" aria-hidden="true">&rarr;</span></button>
       <div class="freeband"><span><svg class="chk"><use href="#ck"/></svg>100% FREE</span><span><svg class="chk"><use href="#ck"/></svg>NO OBLIGATION</span><span><svg class="chk"><use href="#ck"/></svg>NO COMMITMENT</span></div>
-      <p class="freenote">It never costs you anything, and you don't have to choose anyone.</p></div>
+      <p class="freenote">It never costs you anything, and you're never obligated to hire anyone.</p></div>
     </div>
     <p class="safety"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="#ff5a4e"/><path d="M10 5v6M10 14v.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>If anyone is hurt right now, call 911 first.</p>
   </div></div>
@@ -371,7 +371,7 @@ h3{letter-spacing:-.01em}
   <div class="wrap center">
     <p class="eyebrow rv">Who we connect you with</p>
     <h2 class="rv">Three people who can help after a crash</h2>
-    <p class="lead rv">Matched to your situation. You pick each one from 3 local options, and they reach out to you. You don't pay us anything.</p>
+    <p class="lead rv">Matched to your situation by our team. They reach out to you, and you're never obligated to hire anyone. You don't pay us anything.</p>
     <div class="who">
       <div class="wcard rv d1"><span class="num">1</span><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></div><small>First</small><h3>A doctor near you</h3><p>Gets you checked out and writes down every injury, even ones that show up later.</p><ul><li><svg class="chk"><use href="#ck"/></svg>Chiropractors &amp; medical doctors</li><li><svg class="chk"><use href="#ck"/></svg>Accept Florida PIP insurance</li></ul></div>
       <div class="wcard rv d2"><span class="num">2</span><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M5 8h14M5 8l-2.4 6h4.8zM19 8l-2.4 6h4.8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></div><small>Next</small><h3>An injury attorney</h3><p>Explains your options and handles the insurance company, so you don't have to.</p><ul><li><svg class="chk"><use href="#ck"/></svg>Local car accident attorneys</li><li><svg class="chk"><use href="#ck"/></svg>Talk before you give a statement</li></ul></div>
@@ -387,7 +387,7 @@ h3{letter-spacing:-.01em}
     <div class="steps">
       <div class="st rv d1"><div class="n">1</div><h3>Tell us what happened</h3><p>Just tap your answers. About 30 seconds.</p></div>
       <div class="st rv d2"><div class="n">2</div><h3>We match you to your case</h3><p>Attorneys who handle cases like yours, plus a doctor and imaging center nearby.</p></div>
-      <div class="st rv d3"><div class="n">3</div><h3>You choose, they call you</h3><p>Pick from 3 options for each. The ones you pick reach out to you.</p></div>
+      <div class="st rv d3"><div class="n">3</div><h3>We connect you, they call you</h3><p>We send your case to attorneys who handle crashes like yours, and they call you for a free consultation.</p></div>
     </div>
     <button class="btn rv" type="button" data-open="0">Get started now <span class="arr" aria-hidden="true">&rarr;</span></button>
   </div>
@@ -416,12 +416,12 @@ h3{letter-spacing:-.01em}
     <h2 class="rv">Common questions</h2>
     <div class="faq">
       <details><summary>Does this cost me anything?</summary><p>No. It's free for you. Doctors, imaging centers and law firms pay a flat fee to be listed.</p></details>
-      <details><summary>How do you decide who I see?</summary><p>We match you by the type of crash and where you live. Within that match, providers take turns fairly. No one can pay to be shown first.</p></details>
-      <details><summary>Will more than one attorney call me?</summary><p>Only the ones you choose, up to 3. Many people like to talk with more than one attorney before deciding. You pick who contacts you.</p></details>
-      <details><summary>Do I have to use who you show me?</summary><p>No. You see 3 local options for each and choose the ones you want, or none at all. No obligation, no pressure.</p></details>
+      <details><summary>How do you decide who I see?</summary><p>We match you by the type of crash, where you live, and which attorneys in our network handle cases like yours. When we connect you, we tell you the city where your attorney's office is.</p></details>
+      <details><summary>Will more than one attorney call me?</summary><p>Up to 3 attorneys from our network may reach out. Many people like to talk with more than one before deciding. You decide who, if anyone, to hire.</p></details>
+      <details><summary>Do I have to use who you show me?</summary><p>No. A free consultation doesn't commit you to anything. You can say no to anyone who calls, or stop at any time. No obligation, no pressure.</p></details>
       <details><summary>It's been more than 14 days. Can you still help?</summary><p>Yes, reach out anyway. A doctor can still see you, and an attorney can tell you what options you still have.</p></details>
-      <details><summary>I already have a lawyer. Can I still use this?</summary><p>Yes. Just say so in the questions and we'll only show you doctors and imaging centers.</p></details>
-      <details><summary>Who sees my information?</summary><p>Only the providers you choose. We don't sell your information to anyone else.</p></details>
+      <details><summary>I already have a lawyer. Can I still use this?</summary><p>Yes. Just say so in the questions and we'll only help you find a doctor or imaging center.</p></details>
+      <details><summary>Who sees my information?</summary><p>Only the attorneys and providers we match you with, and only if you say yes. We don't sell your information to anyone else.</p></details>
     </div>
   </div>
 </section>
@@ -439,12 +439,11 @@ h3{letter-spacing:-.01em}
 <section class="band" id="results" aria-live="polite">
   <div class="wrap">
     <h2 id="r-title">Your next steps</h2>
-    <div class="nocost"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1b9a6c"/><path d="M7 12.4l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>This is 100% free. There's no cost and no obligation.</b><span>These are the attorneys we found best suited to your kind of crash. You don't have to choose any of them, and you can stop at any time.</span></div></div>
-    <p class="disclose">Attorneys are matched to your case by the kinds of cases they handle and where they practice. Within each match, who you see rotates fairly. Doctors and imaging centers your attorney works with are shown first, but you can choose any of them. We don't own any clinic or law firm. The choice is always yours.</p>
+    <div class="nocost"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1b9a6c"/><path d="M7 12.4l3.2 3.2L17 8.8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>This is 100% free. There's no cost and no obligation.</b><span>You're never obligated to hire anyone, and you can stop at any time.</span></div></div>
     <div id="groups"></div>
-    <div class="summary"><div class="sumtext"><p id="picks">Choose one in each step, or just the ones you need.</p><label class="consent" id="c-wrap" hidden><input type="checkbox" id="c-ok"><span id="c-txt"></span></label><p class="err" id="c-err" role="alert"></p></div><button class="btn sm" id="send" type="button">Have them contact me. It's free</button></div>
+    <p class="disclose">We match you with attorneys in our network by the kinds of cases they handle and how close their office is to you. When we connect you, we'll tell you the city where your attorney's office is. We don't own any law firm or clinic. The Crash Connection is a referral service, not a law firm, and doesn't give legal or medical advice.</p>
+    <div class="summary"><div class="sumtext"><label class="consent" id="c-wrap"><input type="checkbox" id="c-ok"><span id="c-txt"></span></label><p class="err" id="c-err" role="alert"></p></div><button class="btn sm" id="send" type="button">Match me now. It's free</button></div>
     <div class="done" id="done"></div>
-    <p class="sample" style="margin-top:14px">Launch preview: providers shown are examples while our Sarasota network is being built.</p>
   </div>
 </section>
 
@@ -454,11 +453,11 @@ h3{letter-spacing:-.01em}
       <p class="eyebrow">For doctors, imaging centers &amp; law firms</p>
       <h2>Join the network as a founding member</h2>
       <div class="perks">
-        <div><h3>Fair rotation</h3><p>People near you see you as one of 3 choices, in a fair rotation by ZIP code.</p></div>
-        <div><h3>Your preferred partners</h3><p>Tell us who you like working with. When a client picks you, we show your partners as an option too.</p></div>
+        <div><h3>Cases that fit you</h3><p>We send you people whose kind of crash and location fit the cases you handle.</p></div>
+        <div><h3>Your preferred partners</h3><p>Tell us who you like working with. We use that when we connect people with doctors and imaging.</p></div>
         <div><h3>Simple, flat pricing</h3><p>Free for founding members during launch. After that, flat pricing set in advance. Never a percentage of a case, and medical providers never pay per patient.</p></div>
       </div>
-      <details class="demo"><summary>How the rotation works (demo)</summary><div class="q" id="queues"></div></details>
+      
     </div>
     <form class="formcard" id="pform" novalidate>
       <div class="ptabs tabs" role="tablist">
@@ -474,7 +473,7 @@ h3{letter-spacing:-.01em}
       <div id="p-role"></div>
       <label for="p-pref" id="p-pref-l">Lawyers and imaging centers you like to work with</label>
       <textarea id="p-pref" placeholder="Names, one per line"></textarea>
-      <label class="consent"><input type="checkbox" id="p-ok"><span>My license is active, and I agree to the listing terms. Listings rotate fairly, and no fee is tied to the number of patients or cases.</span></label>
+      <label class="consent"><input type="checkbox" id="p-ok"><span>My license is active, and I agree to the listing terms. Pricing is flat and set in advance, never a percentage of a case, and medical providers never pay per patient.</span></label>
       <button class="btn" type="submit">Join as a founding member</button>
       <p class="err" id="p-err" role="alert"></p>
       <p class="ok" id="p-done"></p>
@@ -527,14 +526,14 @@ function go(i){at=i;$('wback').hidden=i===0;$('wbar').style.width=((i+1)/N*100)+
   :`<div class="wq"><h2 id="wq-title">${s.q}</h2><p class="hint">Tap one.</p><div class="tiles${s.one?' one':''}">${s.o.map(o=>`<button class="tile${ans[s.k]===o?' on':''}" type="button" data-a="${esc(o)}">${esc(o)}</button>`).join('')}</div></div>`;
  }else{
   const late=ans.when==='More than 14 days ago';
-  body.innerHTML=`<form class="wq" id="intake" novalidate><h2 id="wq-title">Last step: how can they reach you?</h2><p class="hint">Only the providers you choose will see this.</p>
+  body.innerHTML=`<form class="wq" id="intake" novalidate><h2 id="wq-title">Last step: how can they reach you?</h2><p class="hint">We never share this unless you say yes on the next screen.</p>
   ${late?'<p class="late">More than 14 days? Reach out anyway. An attorney can tell you what options you still have.</p>':''}
   <label for="i-name">Your name</label><input id="i-name" autocomplete="name">
   <div class="row2"><div><label for="i-phone">Phone</label><input id="i-phone" type="tel" autocomplete="tel"></div><div><label for="i-zip">ZIP code</label><input id="i-zip" inputmode="numeric" maxlength="5" autocomplete="postal-code"></div></div>
   <button class="btn" type="submit">Show me my options <span class="arr" aria-hidden="true">&rarr;</span></button>
   <p class="err" id="i-err" role="alert"></p>
   <label class="consent"><input type="checkbox" id="i-cc"><span>Optional: it's OK for The Crash Connection to call or text me to help with my next steps. Msg &amp; data rates may apply.</span></label>
-  <p class="private"><svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="9" width="12" height="9" rx="2" fill="currentColor"/><path d="M7 9V6a3 3 0 016 0v3" stroke="currentColor" stroke-width="2" fill="none"/></svg>100% free. No obligation. We only share your info with the providers you choose next.</p></form>`;
+  <p class="private"><svg width="14" height="14" viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="9" width="12" height="9" rx="2" fill="currentColor"/><path d="M7 9V6a3 3 0 016 0v3" stroke="currentColor" stroke-width="2" fill="none"/></svg>100% free. No obligation. We only share your info with the attorneys and providers we match you with, and only if you say yes.</p></form>`;
   $('intake').addEventListener('submit',submit);
  }
  const f=body.querySelector('.tile.on,.tile,input');if(f)f.focus({preventScroll:true});
@@ -621,38 +620,40 @@ function card(c,p,i){const on=pickedList(c).includes(p.id),note=prefNote(c,p);
  const btn=c==='lawyer'?(on?'&#10003; Will contact you':'+ Also have them contact me'):(on?'Chosen':'Choose this '+one[c]);
  return `<article class="pcard${on?' picked':''}${top?' top':''}">${top}<h3>${esc(p.name)}</h3><p class="meta">${esc(p.city)} · <span class="dist">${dist(p.id)} mi</span></p><div class="tags">${mt}${note?`<span class="tag pref">${esc(note)}</span>`:''}${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><button class="btn${on?'':' soft'}" type="button" data-pick="${c}" data-id="${esc(p.id)}">${btn}</button></article>`}
 function chosenNames(){return Object.keys(shown).flatMap(c=>pickedList(c).map(id=>find(c,id).name))}
+const FL=z=>/^(3[23]\d|34[1-9])\d\d$/.test(z);
+const want={lawyer:false,doctor:false,mri:false};
+function wantList(){const o=[];if(want.lawyer)o.push('up to 3 attorneys from its network that it chooses for my case');if(want.doctor)o.push('a doctor near me');if(want.mri)o.push('an imaging center near me');return o}
+function joinList(a){return a.length<2?(a[0]||''):a.slice(0,-1).join(', ')+' and '+a.at(-1)}
 function render(){
- $('groups').innerHTML=Object.keys(shown).map(c=>`<div class="group"><div class="ghead"><div class="n">${step[c][0]}</div><div><h3>${step[c][1]}</h3><p>${step[c][2]}</p></div></div>${c==='lawyer'?'<p class="lawhint">We suggest starting with your top match. Want to compare? Add the others, too. Up to 3 attorneys can contact you for a free consultation, and you decide who to work with.</p>':''}<div class="cards">${shown[c].map((p,i)=>card(c,p,i)).join('')}</div></div>`).join('');
- const names=chosenNames();
- $('picks').textContent=names.length?'Your choices: '+names.join(', '):'Choose who you want to hear from.';
- const cw=$('c-wrap');cw.hidden=!names.length;
- if(names.length){const list=names.length===1?names[0]:names.slice(0,-1).join(', ')+' and '+names.at(-1);
-  $('c-txt').innerHTML='Yes, I want <b>'+esc(list)+'</b> to call, text or email me at the number I gave about my accident, including by automated means. I don\'t have to agree to this to get care. Msg &amp; data rates may apply.';$('c-ok').checked=false}}
-$('groups').addEventListener('click',e=>{const b=e.target.closest('button[data-pick]');if(!b)return;const c=b.dataset.pick,id=b.dataset.id;
- if(c==='lawyer'){const a=picked.lawyer;const i=a.indexOf(id);if(i>=0)a.splice(i,1);else if(a.length<3)a.push(id)}
- else picked[c]=picked[c]===id?undefined:id;
- render()});
+ const law=ans.law!=='Yes, I already have one';
+ const opt=(k,t,d)=>`<label class="consent mopt"><input type="checkbox" data-want="${k}"${want[k]?' checked':''}><span><b>${t}</b> ${d}</span></label>`;
+ $('groups').innerHTML=(law?`<div class="group"><div class="ghead"><div class="n">1</div><div><h3>Your attorney match</h3><p>We'll match you with up to 3 attorneys in our network who handle ${esc(AREA[need])} near you. They'll call you for a free consultation, and you decide who, if anyone, to hire.</p></div></div></div>`:`<div class="group"><div class="ghead"><div class="n">1</div><div><h3>You already have an attorney</h3><p>Good. We can still help you find care near you.</p></div></div></div>`)+
+ `<div class="group"><div class="ghead"><div class="n">2</div><div><h3>Care near you (optional)</h3><p>Getting checked soon matters, even if you feel okay.</p></div></div>${opt('doctor','Help me find a doctor near me.','A doctor or chiropractor who takes PIP (no-fault) insurance.')}${opt('mri','Help me with imaging if a doctor orders it.','An MRI or X-ray center near me.')}</div>`;
+ const w=wantList();$('c-wrap').hidden=!w.length;$('send').textContent=law?'Match me now. It\'s free':'Connect me. It\'s free';
+ if(w.length)$('c-txt').innerHTML='Yes, The Crash Connection may share my information with <b>'+esc(joinList(w))+'</b>, and they may call, text or email me at the number I gave about my accident, including by automated means. I don\'t have to agree to this to get care. Msg &amp; data rates may apply.';
+ $('c-ok').checked=false}
+$('groups').addEventListener('change',e=>{const b=e.target.closest('input[data-want]');if(!b)return;want[b.dataset.want]=b.checked;render()});
 function submit(e){e.preventDefault();
  const v=id=>$(id).value.trim(),err=$('i-err');
  if(!v('i-name'))return err.textContent='Please tell us your name.';
  if(v('i-phone').replace(/\D/g,'').length<10)return err.textContent='Please enter a 10-digit phone number.';
  if(!/^\d{5}$/.test(v('i-zip')))return err.textContent='Please enter a 5-digit ZIP code.';
- zip=v('i-zip');need=needOf();shown={};picked={lawyer:[]};
- Object.assign(lead,{name:v('i-name'),phone:v('i-phone'),zip,cc:!!($('i-cc')&&$('i-cc').checked)});sendLead('contact',{matched_case_type:AREA[need]});
- let prefs=[];
- if(ans.law!=='Yes, I already have one'){shown.lawyer=takeLawyers(need);picked.lawyer=[shown.lawyer[0].id];prefs=shown.lawyer.flatMap(l=>l.pref||[])}
- shown.doctor=takeFor('doctor',prefs);shown.mri=takeFor('mri',prefs);
- $('r-title').textContent=v('i-name').split(' ')[0]+', here are your options';
+ zip=v('i-zip');need=needOf();
+ Object.assign(lead,{name:v('i-name'),phone:v('i-phone'),zip,cc:!!($('i-cc')&&$('i-cc').checked)});
+ if(!FL(zip)){sendLead('out_of_area',{matched_case_type:AREA[need]});err.innerHTML='Sorry, we only serve Florida right now. If your crash was in another state, that state\'s bar association has a free lawyer referral service that can help.';return}
+ sendLead('contact',{matched_case_type:AREA[need]});
+ want.lawyer=ans.law!=='Yes, I already have one';want.doctor=ans.dr==='Not yet'||!want.lawyer;want.mri=false;
+ $('r-title').textContent=v('i-name').split(' ')[0]+', here\'s what happens next';
  $('done').classList.remove('on');close();
- const r=$('results');r.classList.add('on');render();renderQ();r.scrollIntoView();}
+ const r=$('results');r.classList.add('on');render();r.scrollIntoView();}
 $('send').addEventListener('click',()=>{
- if(chosenNames().length&&!$('c-ok').checked){$('c-err').textContent='Please check the box so the providers you chose can contact you.';return}
+ const w=wantList(),d=$('done');
+ if(!w.length){d.innerHTML='<p>Check at least one box above so we know how to help.</p>';d.classList.add('on');return}
+ if(!$('c-ok').checked){$('c-err').textContent='Please check the box so we can connect you.';return}
  $('c-err').textContent='';
- if(chosenNames().length)sendLead('final',{chosen_attorneys:pickedList('lawyer').map(id=>find('lawyer',id).name).join(', '),chosen_doctor:(pickedList('doctor').map(id=>find('doctor',id).name)[0]||''),chosen_imaging:(pickedList('mri').map(id=>find('mri',id).name)[0]||''),consent_given:'YES',consent_text:$('c-txt').textContent,consent_time:new Date().toISOString()});
- const li=Object.keys(shown).flatMap(c=>pickedList(c).map(id=>`<li>${label[c]}: <b>${esc(find(c,id).name)}</b></li>`));
- const d=$('done');
- d.innerHTML=li.length?`<h3>You did the hard part. We've got it from here.</h3><ul>${li.join('')}</ul><p style="font-size:14px"><b>What you told us:</b> ${S.map(s=>esc(ans[s.k]||'')).filter(Boolean).join(' · ')}</p><p style="color:var(--mute)">On the live site, only the providers you chose get your details, along with a record of your consent, and they reach out to you directly. Nothing was sent in this demo.</p>`:'<p>Choose at least one provider first.</p>';
- d.classList.add('on');d.scrollIntoView({block:'nearest'});});
+ sendLead('final',{match_requested:[want.lawyer?'Attorney (up to 3)':'',want.doctor?'Doctor':'',want.mri?'Imaging':''].filter(Boolean).join(', '),matched_case_type:AREA[need],consent_given:'YES',consent_text:$('c-txt').textContent,consent_time:new Date().toISOString()});
+ d.innerHTML=`<h3>You're all set. We've got it from here.</h3><ol>${want.lawyer?`<li>We match you with attorneys in our network who handle ${esc(AREA[need])}.</li><li>We text you the city where your attorney's office is.</li><li>They call you for a free consultation.</li>`:'<li>We find care near you.</li><li>They call you to set up a visit.</li>'}</ol><p style="font-size:14px"><b>What you told us:</b> ${S.map(s=>esc(ans[s.k]||'')).filter(Boolean).join(' · ')}</p><p style="color:var(--mute)">Watch for a call or text from a local number. You can reply STOP to any text at any time.</p>`;
+ d.classList.add('on');d.scrollIntoView({block:'nearest'});$('send').disabled=true});
 let role='doctor';
 const roleHTML={
  doctor:`<div class="row2"><div><label for="p-lic">Florida license number</label><input id="p-lic"></div><div><label for="p-x">Specialty</label><select id="p-x"><option>Chiropractic</option><option>Orthopedic</option><option>Pain management</option><option>Primary care</option><option>Neurology</option></select></div></div><label class="consent" style="color:var(--ink)"><input type="checkbox" id="p-pip" checked><span>We accept PIP (no-fault) insurance</span></label>`,
@@ -665,16 +666,16 @@ document.getElementById('pform').addEventListener('submit',e=>{
  e.preventDefault();
  const v=id=>(document.getElementById(id)||{value:''}).value.trim(),err=document.getElementById('p-err');
  if(!v('p-biz'))return err.textContent='Please enter your practice or firm name.';
+ if(!v('p-phone')&&!v('p-email'))return err.textContent='Please enter a phone number or email.';
  if(!v('p-lic'))return err.textContent='Please enter your license or Bar number.';
  if(!document.getElementById('p-ok').checked)return err.textContent='Please confirm the listing terms.';
  err.textContent='';
- const tags=[v('p-x')||'Member'];if(v('p-lang'))tags.push(v('p-lang'));
- const p={id:role[0]+'n'+Date.now(),name:v('p-biz'),city:v('p-city')||'Your city',zip:v('p-zip'),tags,pref:[]};
- net[role].push(p);renderQ();
- const ok=document.getElementById('p-done');ok.textContent=`Welcome, ${p.name}. You're now in the ${label[role].toLowerCase()} rotation in this demo. Try the form at the top to see yourself come up.`;ok.classList.add('on');
+ if(/^https?:/.test(location.protocol)&&!/claude\.ai|claudeusercontent/.test(location.hostname)){
+  try{fetch(LEAD_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({_subject:'New '+label[role].toLowerCase()+' signup: '+v('p-biz'),_template:'table',_captcha:'false',stage:'provider_signup',type:label[role],business:v('p-biz'),contact:v('p-contact'),phone:v('p-phone'),email:v('p-email'),city:v('p-city'),zip:v('p-zip'),radius:v('p-rad'),languages:v('p-lang'),license_or_bar_no:v('p-lic'),detail:v('p-x'),extra:(document.getElementById('p-pip')||{}).checked?'yes':'',works_with:v('p-pref'),agreed_terms:'YES',submitted_at:new Date().toISOString()})}).catch(()=>{})}catch(x){}}
+ const ok=document.getElementById('p-done');ok.textContent=`Thanks, ${v('p-biz')}. We got your info and will reach out within one business day to get you set up.`;ok.classList.add('on');
  e.target.reset();setRole(role);
 });
-function renderQ(){
+function renderQ(){if(!document.getElementById('queues'))return;
  document.getElementById('queues').innerHTML='<p>Each search shows the next 3 members in line, then the line moves forward, so everyone gets equal turns. On the live site, only members whose service radius covers the person\'s ZIP are in line.</p>'+
  Object.keys(net).map(c=>`<div><b>${label[c]}</b><ol>${net[c].map((p,i)=>`<li class="${i===ptr[c]?'next':''}">${esc(p.name)}${i===ptr[c]?' (next up)':''}</li>`).join('')}</ol></div>`).join('');
 }
